@@ -1,3 +1,13 @@
 # Verified strings: Portuguese (Brazil) (pt-BR)
 # Strings a native speaker fixed, with the same key and value as in ../pt-BR.yml.
 # AI translation never changes them. Add each string you fix here in the same pull request. See ../CONTRIBUTING.md.
+
+hapticsPage.ModeTuning.Chip.PassthroughOff: "Passagem direta de vibração desativada"
+VirtualDevice.SettingsDialog.AdaptiveTriggerPassthrough.Title: "Passagem direta de gatilhos adaptáveis"
+VirtualDevice.SettingsDialog.LedPassthrough.Title: "Passagem direta de LED"
+VirtualDevice.SettingsDialog.RumblePassthrough.Title: "Passagem direta de vibração"
+atPage.Source.VirtualOutputNoPassthrough: "A saída virtual não oferece suporte à passagem direta de gatilhos adaptáveis. A predefinição de gatilho do DSX é salva neste perfil."
+ctPage.Motion.Passthrough.RequiresVirtual: "A passagem direta de movimento requer um controle DUALSHOCK®4 ou DualSense® virtual. As saídas para mouse e teclado não exigem um."
+ctPage.Touchpad.Passthrough.RequiresVirtual: "A passagem direta do touchpad requer um controle DUALSHOCK®4 ou DualSense® virtual. A saída para mouse não exige um."
+hapticsPage.GameFeedback.Haptics: "Passagem direta de resposta tátil"
+hapticsPage.GameFeedback.Speaker: "Passagem direta de SpeakerFX"
