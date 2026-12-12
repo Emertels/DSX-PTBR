@@ -11,3 +11,5 @@ ctPage.Motion.Passthrough.RequiresVirtual: "A passagem direta de movimento reque
 ctPage.Touchpad.Passthrough.RequiresVirtual: "A passagem direta do touchpad requer um controle DUALSHOCK®4 ou DualSense® virtual. A saída para mouse não exige um."
 hapticsPage.GameFeedback.Haptics: "Passagem direta de resposta tátil"
 hapticsPage.GameFeedback.Speaker: "Passagem direta de SpeakerFX"
+ctPage.Motion.GyroSignal.PassthroughOnlyCalibration: "Na passagem direta, só a calibração se aplica."
+ctPage.Motion.GyroSignal.PassthroughReason: "A passagem direta envia os dados de movimento brutos, então essas configurações não se aplicam."
